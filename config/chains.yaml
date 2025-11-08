@@ -1,0 +1,263 @@
+# Runtime may be: evm | solana | tron | near | aptos | sui | cardano | sei | cosmos
+# Router choices for EVM: oneinch | 0x | uniswapv3 (implement in tools/dex_router.py)
+# For Solana: jupiter
+chains:
+  - key: ethereum
+    name: Ethereum
+    runtime: evm
+    chain_id: 1
+    rpc: ${ALCHEMY_ETH_URL}
+    router: oneinch
+    explorer: https://etherscan.io
+    stable: USDC
+    parking_asset: USDC
+  - key: bsc
+    name: BNB Smart Chain
+    runtime: evm
+    chain_id: 56
+    rpc: ${QUICKNODE_BNB_URL}
+    router: 0x
+    explorer: https://bscscan.com
+    stable: USDT
+    parking_asset: USDT
+  - key: base
+    name: Base
+    runtime: evm
+    chain_id: 8453
+    rpc: ${ALCHEMY_BASE_URL}
+    router: 0x
+    explorer: https://basescan.org
+    stable: USDC
+    parking_asset: USDC
+  - key: arbitrum
+    name: Arbitrum One
+    runtime: evm
+    chain_id: 42161
+    rpc: ${ALCHEMY_ARB_URL}
+    router: oneinch
+    explorer: https://arbiscan.io
+    stable: USDC
+    parking_asset: USDC
+  - key: optimism
+    name: Optimism
+    runtime: evm
+    chain_id: 10
+    rpc: ${ALCHEMY_OPT_URL}
+    router: 0x
+    explorer: https://optimistic.etherscan.io
+    stable: USDC
+    parking_asset: USDC
+  - key: polygon
+    name: Polygon PoS
+    runtime: evm
+    chain_id: 137
+    rpc: ${ALCHEMY_POLYGON_URL}
+    router: 0x
+    explorer: https://polygonscan.com
+    stable: USDC
+    parking_asset: USDC
+  - key: avalanche
+    name: Avalanche C-Chain
+    runtime: evm
+    chain_id: 43114
+    rpc: ${QUICKNODE_AVAX_URL}
+    router: oneinch
+    explorer: https://snowtrace.io
+    stable: USDC
+    parking_asset: USDC
+  - key: fantom
+    name: Fantom
+    runtime: evm
+    chain_id: 250
+    rpc: ${ANKR_FANTOM_URL}
+    router: oneinch
+    explorer: https://ftmscan.com
+    stable: USDC
+    parking_asset: USDC
+  - key: zksync
+    name: zkSync Era
+    runtime: evm
+    chain_id: 324
+    rpc: ${ALCHEMY_ZKSYNC_URL}
+    router: 0x
+    explorer: https://explorer.zksync.io
+    stable: USDC
+    parking_asset: USDC
+  - key: scroll
+    name: Scroll
+    runtime: evm
+    chain_id: 534352
+    rpc: ${SCROLL_RPC_URL}
+    router: 0x
+    explorer: https://scrollscan.com
+    stable: USDC
+    parking_asset: USDC
+  - key: linea
+    name: Linea
+    runtime: evm
+    chain_id: 59144
+    rpc: ${LINEA_RPC_URL}
+    router: 0x
+    explorer: https://lineascan.build
+    stable: USDC
+    parking_asset: USDC
+  - key: mantle
+    name: Mantle
+    runtime: evm
+    chain_id: 5000
+    rpc: ${MANTLE_RPC_URL}
+    router: oneinch
+    explorer: https://mantlescan.xyz
+    stable: USDT
+    parking_asset: USDT
+  - key: cronos
+    name: Cronos
+    runtime: evm
+    chain_id: 25
+    rpc: ${CRONOS_RPC_URL}
+    router: vvs # placeholder
+    explorer: https://cronoscan.com
+    stable: USDC
+    parking_asset: USDC
+  - key: blast
+    name: Blast
+    runtime: evm
+    chain_id: 81457
+    rpc: ${BLAST_RPC_URL}
+    router: 0x
+    explorer: https://blastscan.io
+    stable: USDB
+    parking_asset: USDB
+  - key: starknet
+    name: Starknet
+    runtime: evm
+    chain_id: 0x534e5f4d41494e
+    rpc: ${STARKNET_RPC_URL}
+    router: jedi # placeholder
+    explorer: https://starkscan.co
+    stable: USDC
+    parking_asset: USDC
+  - key: mode
+    name: Mode
+    runtime: evm
+    chain_id: 34443
+    rpc: ${MODE_RPC_URL}
+    router: 0x
+    explorer: https://modescan.io
+    stable: USDC
+    parking_asset: USDC
+  - key: manta
+    name: Manta Pacific
+    runtime: evm
+    chain_id: 169
+    rpc: ${MANTA_RPC_URL}
+    router: 0x
+    explorer: https://pacific-explorer.manta.network
+    stable: USDC
+    parking_asset: USDC
+  - key: kava
+    name: Kava EVM
+    runtime: evm
+    chain_id: 2222
+    rpc: ${KAVA_RPC_URL}
+    router: 0x
+    explorer: https://kavascan.com
+    stable: USDT
+    parking_asset: USDT
+  - key: celo
+    name: Celo
+    runtime: evm
+    chain_id: 42220
+    rpc: ${CELO_RPC_URL}
+    router: 0x
+    explorer: https://celoscan.io
+    stable: USDC
+    parking_asset: USDC
+  - key: harmony
+    name: Harmony
+    runtime: evm
+    chain_id: 1666600000
+    rpc: ${HARMONY_RPC_URL}
+    router: oneinch
+    explorer: https://explorer.harmony.one
+    stable: USDC
+    parking_asset: USDC
+  - key: berachain
+    name: Berachain
+    runtime: evm
+    chain_id: 80094
+    rpc: ${BERACHAIN_RPC_URL}
+    router: 0x
+    explorer: https://berascan.com
+    stable: HONEY
+    parking_asset: HONEY
+  - key: zora
+    name: Zora
+    runtime: evm
+    chain_id: 7777777
+    rpc: ${ZORA_RPC_URL}
+    router: 0x
+    explorer: https://explorer.zora.energy
+    stable: USDC
+    parking_asset: USDC
+  - key: metis
+    name: Metis
+    runtime: evm
+    chain_id: 1088
+    rpc: ${METIS_RPC_URL}
+    router: 0x
+    explorer: https://explorer.metis.io
+    stable: USDT
+    parking_asset: USDT
+
+  # Non-EVM and alt-VM
+  - key: solana
+    name: Solana
+    runtime: solana
+    rpc: ${HELIUS_URL}
+    router: jupiter
+    explorer: https://solscan.io
+    stable: USDC
+    parking_asset: USDC
+  - key: tron
+    name: Tron
+    runtime: tron
+    rpc: ${TRON_RPC_URL}
+    explorer: https://tronscan.org
+    stable: USDT
+    parking_asset: USDT
+  - key: near
+    name: NEAR
+    runtime: near
+    rpc: ${NEAR_RPC_URL}
+    explorer: https://explorer.near.org
+    stable: USDC
+    parking_asset: USDC
+  - key: aptos
+    name: Aptos
+    runtime: aptos
+    rpc: ${APTOS_RPC_URL}
+    explorer: https://explorer.aptoslabs.com
+    stable: USDC
+    parking_asset: USDC
+  - key: sui
+    name: Sui
+    runtime: sui
+    rpc: ${SUI_RPC_URL}
+    explorer: https://suiscan.xyz
+    stable: USDC
+    parking_asset: USDC
+  - key: sei
+    name: Sei
+    runtime: sei
+    rpc: ${SEI_RPC_URL}
+    explorer: https://www.seiscan.com
+    stable: USDC
+    parking_asset: USDC
+  - key: cardano
+    name: Cardano
+    runtime: cardano
+    rpc: ${CARDANO_RPC_URL}
+    explorer: https://cardanoscan.io
+    stable: iUSD
+    parking_asset: iUSD

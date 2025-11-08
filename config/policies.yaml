@@ -1,0 +1,27 @@
+risk_weights:
+  token_contract: 0.25
+  liquidity_market: 0.20
+  protocol_health: 0.20
+  anomaly: 0.15
+  external_scanners: 0.10
+  governance_team: 0.10
+
+hard_blocks:
+  - rule: "proxy_upgradable and can_mint and lp_usd < 1000000"
+    action: "BLOCK"
+  - rule: "owner_is_eoa and timelock_days < 1 and tvl_30d_change < -0.6"
+    action: "BLOCK"
+
+mitigations:
+  - rule: "safety_score < 75"
+    actions: ["reduce_allocation:0.5", "tighten_slippage:50%", "require_safe_threshold:2"]
+  - rule: "volatility_7d > 0.8"
+    actions: ["enable_dca:4", "min_receive_pct:99.2"]
+
+execution_limits:
+  max_trade_usd: 2000
+  max_position_usd: 10000
+  require_safe_for_high_risk: true
+
+pnl:
+  method: FIFO  # FIFO | LIFO

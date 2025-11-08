@@ -1,0 +1,15 @@
+# Core
+langchain==0.3.7
+langgraph==0.2.34
+langchain-openai==0.2.6
+pydantic==2.9.2
+python-dotenv==1.0.1
+requests==2.32.3
+web3==6.20.2
+pandas==2.2.2
+
+# Optional runtimes
+solana==0.34.3           # Solana client
+solders==0.20.0
+aptos-sdk==0.7.4         # Aptos
+sui-sdk==0.1.7           # placeholder; replace with preferred Sui SDK
